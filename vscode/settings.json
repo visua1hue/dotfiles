@@ -22,6 +22,7 @@
   "workbench.editorAssociations": {
     "*.svg": "default"
   },
+  "workbench.experimental.modernUIEditorTabStyle": "pill",
   "workbench.layoutControl.enabled": false,
   "workbench.sideBar.location": "right",
   "workbench.startupEditor": "none",
